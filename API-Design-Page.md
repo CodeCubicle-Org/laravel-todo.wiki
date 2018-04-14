@@ -8,6 +8,6 @@ Based on our story map we want to extract any API resource paths and parameters 
 * ...
 
 | Resource Path  | Parameters | Story ID |
-| ------------- | ------------- | ------------- |
-| /todoapi/reassigntask  | [`task-id`] [`team member`]  |
+| :-------- | :-------: | :--------: |
+| /todoapi/reassigntask  | [`task-id`] [`team member`]  | **TD-E8** |
 | Content Cell  | Content Cell  |
