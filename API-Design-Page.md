@@ -7,7 +7,7 @@ Based on our story map we want to extract any API resource paths and parameters 
 ## Resource Paths
 * ...
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
+| Resource Path  | Parameters | Story ID |
+| ------------- | ------------- | ------------- |
+| /todoapi/reassigntask  | [`task-id`] [`team member`]  |
 | Content Cell  | Content Cell  |
